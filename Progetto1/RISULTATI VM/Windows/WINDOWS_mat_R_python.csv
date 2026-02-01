@@ -1,0 +1,22 @@
+Software,System,Matrix,Decomposition,Relative Error,Execution Time (sec),Memory (MB)
+MATLAB,Windows,G3_circuit.mat,chol,2.91918e-12,19.34,294.27
+MATLAB,Windows,apache2.mat,chol,4.35558e-11,15.95,174.31
+MATLAB,Windows,cfd1.mat,chol,8.85401e-14,2.46,58.99
+MATLAB,Windows,cfd2.mat,chol,3.32249e-13,6.21,99.85
+MATLAB,Windows,ex15.mat,chol,6.6866e-07,0.05,3.27
+MATLAB,Windows,parabolic_fem.mat,chol,1.04286e-12,2.23,136.21
+MATLAB,Windows,shallow_water1.mat,chol,2.39064e-16,0.33,13.13
+MATLAB,Windows,StocF-1465.mat,ldl,1.65621e-10,991.24,696.93
+R,Windows,apache2.mtx,chol,1.72180143365502e-11,225.58,1728.6
+R,Windows,cfd1.mtx,chol,1.30264127828433e-13,6.5,312.22
+R,Windows,cfd2.mtx,chol,1.27750318052995e-12,37.72,600.14
+R,Windows,ex15.mtx,chol,7.29857347675095e-07,0.13,4.78
+R,Windows,parabolic_fem.mtx,chol,2.3078895379914e-12,7.67,416.75
+R,Windows,shallow_water1.mtx,chol,2.79058458269599e-16,0.75,34.24
+PYTHON,Windows,ex15.mtx,chol,1.2039507062705946e-06,4.57,52.63
+PYTHON,Windows,shallow_water1.mtx,chol,2.543328841980653e-16,4.80,189.94
+PYTHON,Windows,cfd1.mtx,chol,5.0374898476671044e-14,54.51,1396.16
+PYTHON,Windows,cfd2.mtx,chol,5.435094718222514e-13,153.09,2860.58
+PYTHON,Windows,parabolic_fem.mtx,chol,8.310348334634604e-13,41.00,1375.57
+PYTHON,Windows,apache2.mtx,chol,1.107337068156641e-11,1983.42,9529.78
+PYTHON,Windows,G3_circuit.mtx,chol,8.752458511126533e-13,2688.55,9276.36

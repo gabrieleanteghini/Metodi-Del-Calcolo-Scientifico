@@ -1,0 +1,9 @@
+Software,System,Matrix,Decomposition,Relative Error,Execution Time (sec),Memory (MB)
+MATLAB,Windows,G3_circuit.mat,chol,2.91918e-12,19.34,294.27
+MATLAB,Windows,apache2.mat,chol,4.35558e-11,15.95,174.31
+MATLAB,Windows,cfd1.mat,chol,8.85401e-14,2.46,58.99
+MATLAB,Windows,cfd2.mat,chol,3.32249e-13,6.21,99.85
+MATLAB,Windows,ex15.mat,chol,6.6866e-07,0.05,3.27
+MATLAB,Windows,parabolic_fem.mat,chol,1.04286e-12,2.23,136.21
+MATLAB,Windows,shallow_water1.mat,chol,2.39064e-16,0.33,13.13
+MATLAB,Windows,StocF-1465.mat,ldl,1.65621e-10,991.24,696.93

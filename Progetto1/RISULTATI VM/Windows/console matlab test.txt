@@ -1,0 +1,326 @@
+>> prog_dec
+C:\\Users\\ricky\\Desktop\\Progetto\\data\\mat\\Flan_1565.mat
+Out of memory.
+
+Error in matlab.internal.decomposition.SparseLU (line 22)
+                f.umfpack_ = matlab.internal.decomposition.builtin.UMFPACKWrapper(A, pivtol, sympivtol, useMinDegree);
+
+Error in decomposition>chooseDecomposition (line 982)
+    decA = matlab.internal.decomposition.SparseLU(A, luPivot, luSymPivot, mindegree, iterRef);
+
+Error in decomposition (line 158)
+                    [f.Underlying, type, f.ScaleFactor] = chooseDecomposition(A, ...
+
+Error in prog_dec (line 24)
+    dA = decomposition(A);
+
+Related documentation
+ 
+>> prog_dec
+C:\\Users\\ricky\\Desktop\\Progetto\\data\\mat\\G3_circuit.mat
+Tempo impiegato: 19.3387
+Errore relativo: 2.9192e-12
+  Name                      Size                      Bytes  Class            Attributes
+
+  A                   1585478x1585478             135257048  double           sparse    
+  ans                       1x1                           8  double                     
+  b                   1585478x1                    12683824  double                     
+  dA                        1x1                  2201576313  decomposition              
+  err_rel                   1x1                           8  double                     
+  execution_time            1x1                           8  double                     
+  file_dir                  7x1                        5879  struct                     
+  file_name                 1x14                         28  char                       
+  folder_path               1x48                         96  char                       
+  full_path                 1x62                        124  char                       
+  i                         1x1                           8  double                     
+  mat                       1x1                   135258794  struct                     
+  result_file               1x1                           8  double                     
+  x                   1585478x1                    12683824  double                     
+  xe                  1585478x1                    12683824  double                     
+
+C:\\Users\\ricky\\Desktop\\Progetto\\data\\mat\\apache2.mat
+Tempo impiegato: 15.9498
+Errore relativo: 4.3556e-11
+  Name                     Size                     Bytes  Class            Attributes
+
+  A                   715176x715176              82807336  double           sparse    
+  ans                      1x1                          8  double                     
+  b                   715176x1                    5721408  double                     
+  dA                       1x1                 1890574961  decomposition              
+  err_rel                  1x1                          8  double                     
+  execution_time           1x1                          8  double                     
+  file_dir                 7x1                       5879  struct                     
+  file_name                1x11                        22  char                       
+  folder_path              1x48                        96  char                       
+  full_path                1x59                       118  char                       
+  i                        1x1                          8  double                     
+  mat                      1x1                   82809086  struct                     
+  result_file              1x1                          8  double                     
+  size_sum                 1x1                          8  double                     
+  spazio                   1x1                          8  double                     
+  system                   1x7                         14  char                       
+  x                   715176x1                    5721408  double                     
+  xe                  715176x1                    5721408  double                     
+
+C:\\Users\\ricky\\Desktop\\Progetto\\data\\mat\\cfd1.mat
+Tempo impiegato: 2.4645
+Errore relativo: 8.854e-14
+  Name                    Size                   Bytes  Class            Attributes
+
+  A                   70656x70656             29774536  double           sparse    
+  ans                     1x1                        8  double                     
+  b                   70656x1                   565248  double                     
+  dA                      1x1                392281801  decomposition              
+  err_rel                 1x1                        8  double                     
+  execution_time          1x1                        8  double                     
+  file_dir                7x1                     5879  struct                     
+  file_name               1x8                       16  char                       
+  folder_path             1x48                      96  char                       
+  full_path               1x56                     112  char                       
+  i                       1x1                        8  double                     
+  mat                     1x1                 30386328  struct                     
+  result_file             1x1                        8  double                     
+  size_sum                1x1                        8  double                     
+  spazio                  1x1                        8  double                     
+  system                  1x7                       14  char                       
+  x                   70656x1                   565248  double                     
+  xe                  70656x1                   565248  double                     
+
+C:\\Users\\ricky\\Desktop\\Progetto\\data\\mat\\cfd2.mat
+Tempo impiegato: 6.2107
+Errore relativo: 3.3225e-13
+  Name                     Size                    Bytes  Class            Attributes
+
+  A                   123440x123440             50354024  double           sparse    
+  ans                      1x1                         8  double                     
+  b                   123440x1                    987520  double                     
+  dA                       1x1                 772253329  decomposition              
+  err_rel                  1x1                         8  double                     
+  execution_time           1x1                         8  double                     
+  file_dir                 7x1                      5879  struct                     
+  file_name                1x8                        16  char                       
+  folder_path              1x48                       96  char                       
+  full_path                1x56                      112  char                       
+  i                        1x1                         8  double                     
+  mat                      1x1                  51383416  struct                     
+  result_file              1x1                         8  double                     
+  size_sum                 1x1                         8  double                     
+  spazio                   1x1                         8  double                     
+  system                   1x7                        14  char                       
+  x                   123440x1                    987520  double                     
+  xe                  123440x1                    987520  double                     
+
+C:\\Users\\ricky\\Desktop\\Progetto\\data\\mat\\ex15.mat
+Tempo impiegato: 0.053775
+Errore relativo: 6.6866e-07
+  Name                   Size                Bytes  Class            Attributes
+
+  A                   6867x6867            1633696  double           sparse    
+  ans                    1x1                     8  double                     
+  b                   6867x1                 54936  double                     
+  dA                     1x1               4663785  decomposition              
+  err_rel                1x1                     8  double                     
+  execution_time         1x1                     8  double                     
+  file_dir               7x1                  5879  struct                     
+  file_name              1x8                    16  char                       
+  folder_path            1x48                   96  char                       
+  full_path              1x56                  112  char                       
+  i                      1x1                     8  double                     
+  mat                    1x1               1635454  struct                     
+  result_file            1x1                     8  double                     
+  size_sum               1x1                     8  double                     
+  spazio                 1x1                     8  double                     
+  system                 1x7                    14  char                       
+  x                   6867x1                 54936  double                     
+  xe                  6867x1                 54936  double                     
+
+C:\\Users\\ricky\\Desktop\\Progetto\\data\\mat\\parabolic_fem.mat
+Tempo impiegato: 2.2255
+Errore relativo: 1.0429e-12
+  Name                     Size                    Bytes  Class            Attributes
+
+  A                   525825x525825             63000608  double           sparse    
+  ans                      1x1                         8  double                     
+  b                   525825x1                   4206600  double                     
+  dA                       1x1                 476625297  decomposition              
+  err_rel                  1x1                         8  double                     
+  execution_time           1x1                         8  double                     
+  file_dir                 7x1                      5879  struct                     
+  file_name                1x17                       34  char                       
+  folder_path              1x48                       96  char                       
+  full_path                1x65                      130  char                       
+  i                        1x1                         8  double                     
+  mat                      1x1                  67209208  struct                     
+  result_file              1x1                         8  double                     
+  size_sum                 1x1                         8  double                     
+  spazio                   1x1                         8  double                     
+  system                   1x7                        14  char                       
+  x                   525825x1                   4206600  double                     
+  xe                  525825x1                   4206600  double                     
+
+C:\\Users\\ricky\\Desktop\\Progetto\\data\\mat\\shallow_water1.mat
+Tempo impiegato: 0.32997
+Errore relativo: 2.3906e-16
+  Name                    Size                  Bytes  Class            Attributes
+
+  A                   81920x81920             5898248  double           sparse    
+  ans                     1x1                       8  double                     
+  b                   81920x1                  655360  double                     
+  dA                      1x1                42456017  decomposition              
+  err_rel                 1x1                       8  double                     
+  execution_time          1x1                       8  double                     
+  file_dir                7x1                    5879  struct                     
+  file_name               1x18                     36  char                       
+  folder_path             1x48                     96  char                       
+  full_path               1x66                    132  char                       
+  i                       1x1                       8  double                     
+  mat                     1x1                 5902084  struct                     
+  result_file             1x1                       8  double                     
+  size_sum                1x1                       8  double                     
+  spazio                  1x1                       8  double                     
+  system                  1x7                      14  char                       
+  x                   81920x1                  655360  double                     
+  xe                  81920x1                  655360  double                     
+
+>> prog_dec
+C:\\Users\\ricky\\Desktop\\Progetto\\data\\mat\\StocF-1465.mat
+Tempo impiegato: 991.237
+Errore relativo: 1.6562e-10
+  Name                      Size                       Bytes  Class            Attributes
+
+  A                   1465137x1465137              347807328  double           sparse    
+  ans                       1x1                            8  double                     
+  b                   1465137x1                     11721096  double                     
+  dA                        1x1                  10346705951  decomposition              
+  err_rel                   1x1                            8  double                     
+  execution_time            1x1                            8  double                     
+  file_dir                  1x1                         1173  struct                     
+  file_name                 1x14                          28  char                       
+  folder_path               1x48                          96  char                       
+  full_path                 1x62                         124  char                       
+  i                         1x1                            8  double                     
+  mat                       1x1                    347812104  struct                     
+  result_file               1x1                            8  double                     
+  x                   1465137x1                     11721096  double                     
+  xe                  1465137x1                     11721096  double                     
+
+>> prog1
+>> prog1
+C:\\Users\\ricky\\Desktop\\Progetto\\data\\mat\\G3_circuit.mat
+Out of memory.
+
+Error in prog1 (line 31)
+    R = chol(A);
+
+Related documentation
+ 
+>> prog1
+C:\\Users\\ricky\\Desktop\\Progetto\\data\\mat\\apache2.mat
+Out of memory.
+
+Error in prog1 (line 31)
+    R = chol(A);
+
+Related documentation
+ 
+>> prog1
+C:\\Users\\ricky\\Desktop\\Progetto\\data\\mat\\cfd1.mat
+Tempo impiegato: 192.7242
+Errore relativo: 2.3867e-13
+  Name                    Size                    Bytes  Class     Attributes
+
+  A                   70656x70656              29774536  double    sparse    
+  R                   70656x70656            1268173672  double    sparse    
+  ans                     1x1                         8  double              
+  b                   70656x1                   1130496  double    sparse    
+  err_rel                 1x1                         8  double              
+  execution_time          1x1                         8  double              
+  file_dir                5x1                      4307  struct              
+  file_name               1x8                        16  char                
+  folder_path             1x48                       96  char                
+  full_path               1x56                      112  char                
+  i                       1x1                         8  double              
+  mat                     1x1                  30386328  struct              
+  result_file             1x1                         8  double              
+  x                   70656x1                   2826224  double    sparse    
+  xe                  70656x1                    565248  double              
+
+C:\\Users\\ricky\\Desktop\\Progetto\\data\\mat\\cfd2.mat
+Tempo impiegato: 179.3752
+Errore relativo: 5.6478e-13
+  Name                     Size                     Bytes  Class     Attributes
+
+  A                   123440x123440              50354024  double    sparse    
+  R                   123440x123440            2498198312  double    sparse    
+  ans                      1x1                          8  double              
+  b                   123440x1                    1975056  double    sparse    
+  err_rel                  1x1                          8  double              
+  execution_time           1x1                          8  double              
+  file_dir                 5x1                       4307  struct              
+  file_name                1x8                         16  char                
+  folder_path              1x48                        96  char                
+  full_path                1x56                       112  char                
+  i                        1x1                          8  double              
+  mat                      1x1                   51383416  struct              
+  result_file              1x1                          8  double              
+  size_sum                 1x1                          8  double              
+  spazio                   1x1                          8  double              
+  system                   1x7                         14  char                
+  x                   123440x1                    1975056  double    sparse    
+  xe                  123440x1                     987520  double              
+
+C:\\Users\\ricky\\Desktop\\Progetto\\data\\mat\\ex15.mat
+Tempo impiegato: 0.11143
+Errore relativo: 8.5531e-07
+  Name                   Size                Bytes  Class     Attributes
+
+  A                   6867x6867            1633696  double    sparse    
+  R                   6867x6867            4186000  double    sparse    
+  ans                    1x1                     8  double              
+  b                   6867x1                109808  double    sparse    
+  err_rel                1x1                     8  double              
+  execution_time         1x1                     8  double              
+  file_dir               5x1                  4307  struct              
+  file_name              1x8                    16  char                
+  folder_path            1x48                   96  char                
+  full_path              1x56                  112  char                
+  i                      1x1                     8  double              
+  mat                    1x1               1635454  struct              
+  result_file            1x1                     8  double              
+  size_sum               1x1                     8  double              
+  spazio                 1x1                     8  double              
+  system                 1x7                    14  char                
+  x                   6867x1                274576  double    sparse    
+  xe                  6867x1                 54936  double              
+
+C:\\Users\\ricky\\Desktop\\Progetto\\data\\mat\\parabolic_fem.mat
+Out of memory.
+
+Error in prog1 (line 31)
+    R = chol(A);
+
+Related documentation
+ 
+>> prog1
+C:\\Users\\ricky\\Desktop\\Progetto\\data\\mat\\shallow_water1.mat
+Tempo impiegato: 7.9213
+Errore relativo: 3.2044e-16
+  Name                    Size                   Bytes  Class     Attributes
+
+  A                   81920x81920              5898248  double    sparse    
+  R                   81920x81920            368859400  double    sparse    
+  ans                     1x1                        8  double              
+  b                   81920x1                  1310736  double    sparse    
+  err_rel                 1x1                        8  double              
+  execution_time          1x1                        8  double              
+  file_dir                1x1                     1181  struct              
+  file_name               1x18                      36  char                
+  folder_path             1x48                      96  char                
+  full_path               1x66                     132  char                
+  i                       1x1                        8  double              
+  mat                     1x1                  5902084  struct              
+  result_file             1x1                        8  double              
+  x                   81920x1                  1310736  double    sparse    
+  xe                  81920x1                   655360  double              
+
+>> 

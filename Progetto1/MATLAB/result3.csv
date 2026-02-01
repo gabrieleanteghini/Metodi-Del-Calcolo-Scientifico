@@ -1,0 +1,13 @@
+Software,System,Matrix,Decomposition,Relative Error,Execution Time (sec),Memory (MB)
+MATLAB,Linux,Flan_1565.mat,chol,2.38458e-12,436.70,3605.13
+MATLAB,Linux,G3_circuit.mat,chol,3.57501e-12,12.59,294.27
+MATLAB,Linux,StocF-1465.mat,chol,2.43703e-10,582.98,696.93
+MATLAB,Linux,apache2.mat,chol,4.3926e-11,12.30,174.31
+MATLAB,Linux,cfd1.mat,chol,9.95401e-14,0.99,58.99
+MATLAB,Linux,cfd2.mat,chol,3.5914e-13,1.76,99.85
+MATLAB,Linux,ex15.mat,chol,6.3858e-07,0.05,3.27
+MATLAB,Linux,parabolic_fem.mat,chol,1.04977e-12,1.58,136.21
+MATLAB,Linux,shallow_water1.mat,chol,2.37727e-16,0.16,13.13
+Software,System,Matrix,Decomposition,Relative Error,Execution Time (sec),Memory (MB)
+MATLAB,Linux,Flan_1565.mat,chol,2.38458e-12,558.36,3605.13
+MATLAB,Linux,G3_circuit.mat,chol,3.57501e-12,11.18,294.27

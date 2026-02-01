@@ -1,0 +1,2 @@
+Software,System,Matrix,Dimension,Relative Error,Execution Time (sec),Memory (MB)
+Python,Darwin,apache2.mtx,"(715176, 715176)",1.1095602418166074e-11,0:07:16.791699,8905.93359375
